@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sebuah surat cinta digital interaktif untuk Reaa 💙">
+    <meta name="theme-color" content="#7BCBFF">
+    <title>Digital Letterlove 💙 </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="starCanvas"></canvas>
+<div id="floatingHearts" class="floating-hearts" aria-hidden="true"></div>
+
+<!-- HALAMAN 1 - OPENING -->
+<section id="pageOpening" class="page active" aria-label="Pembuka">
+    <div class="page-content">
+        <div class="stitch-character" aria-hidden="true">
+            <svg viewBox="0 0 240 300" class="stitch-svg"><g class="stitch-whole"><ellipse cx="120" cy="278" rx="45" ry="8" fill="rgba(0,0,0,0.12)" class="stitch-shadow"/><g class="stitch-legs"><ellipse cx="92" cy="255" rx="22" ry="13" fill="#4A8FC7"/><ellipse cx="148" cy="255" rx="22" ry="13" fill="#4A8FC7"/><circle cx="80" cy="255" r="3.5" fill="#AEE2FF"/><circle cx="89" cy="251" r="3.5" fill="#AEE2FF"/><circle cx="98" cy="251" r="3.5" fill="#AEE2FF"/><circle cx="136" cy="251" r="3.5" fill="#AEE2FF"/><circle cx="145" cy="251" r="3.5" fill="#AEE2FF"/><circle cx="154" cy="255" r="3.5" fill="#AEE2FF"/></g><ellipse cx="120" cy="195" rx="60" ry="65" fill="#5BA8E0"/><ellipse cx="120" cy="200" rx="38" ry="40" fill="#AEE2FF"/><g class="stitch-left-arm"><ellipse cx="60" cy="178" rx="17" ry="12" fill="#5BA8E0" transform="rotate(-20,60,178)"/></g><g class="stitch-wave-arm"><ellipse cx="182" cy="145" rx="17" ry="12" fill="#5BA8E0" transform="rotate(-55,182,145)"/><circle cx="194" cy="128" r="7" fill="#5BA8E0"/></g><g class="stitch-head-group"><g class="stitch-ear-l"><path d="M52,98 C30,40 12,20 40,24 C56,28 66,58 66,82Z" fill="#5BA8E0"/><path d="M56,92 C38,48 30,30 48,32 C58,35 64,58 64,78Z" fill="#FFB6D0"/></g><g class="stitch-ear-r"><path d="M188,98 C210,40 228,20 200,24 C184,28 174,58 174,82Z" fill="#5BA8E0"/><path d="M184,92 C202,48 210,30 192,32 C182,35 176,58 176,78Z" fill="#FFB6D0"/></g><circle cx="120" cy="110" r="54" fill="#5BA8E0"/><g class="stitch-eye-l"><ellipse cx="97" cy="105" rx="19" ry="21" fill="white"/><circle class="stitch-pupil" cx="101" cy="108" r="11" fill="#1a1a2e"/><circle cx="106" cy="102" r="5" fill="white"/><circle cx="96" cy="112" r="2.5" fill="white" opacity="0.5"/></g><g class="stitch-eye-r"><ellipse cx="143" cy="105" rx="19" ry="21" fill="white"/><circle class="stitch-pupil" cx="139" cy="108" r="11" fill="#1a1a2e"/><circle cx="144" cy="102" r="5" fill="white"/><circle cx="134" cy="112" r="2.5" fill="white" opacity="0.5"/></g><ellipse cx="120" cy="124" rx="8" ry="5" fill="#2a2a4e"/><g class="stitch-mouth"><path d="M92,135 Q106,152 120,138 Q134,152 148,135" stroke="#2a2a4e" stroke-width="3" fill="none" stroke-linecap="round"/></g><ellipse cx="78" cy="125" rx="10" ry="6" fill="#FFB6D0" opacity="0.45" class="stitch-blush"/><ellipse cx="162" cy="125" rx="10" ry="6" fill="#FFB6D0" opacity="0.45" class="stitch-blush"/></g></g></svg>
+        </div>
+        <h1 class="opening-title fade-in-up">Hi bǎo bèi, <span class="highlight">Reaa</span> 💙</h1>
+        <p class="opening-desc fade-in-up delay-1">Aku punya sesuatu yang sudah lama ingin aku sampaikan. Sebuah pesan kecil yang berisi rasa terima kasih, rasa bangga, dan semua hal yang mungkin belum pernah aku ungkapkan sepenuhnya.</p>
+        <button id="btnOpening" class="btn-glow fade-in-up delay-2">Mau liat ga?? pencet ini ya bèi 💕</button>
+    </div>
+</section>
+
+<!-- HALAMAN 2 - PASSWORD -->
+<section id="pagePassword" class="page" aria-label="Password">
+    <div class="page-content pw-center">
+        <div class="stitch-character stitch-sm" aria-hidden="true">
+            <svg viewBox="0 0 240 300" class="stitch-svg"><g class="stitch-whole"><ellipse cx="120" cy="278" rx="45" ry="8" fill="rgba(0,0,0,0.12)" class="stitch-shadow"/><g class="stitch-legs"><ellipse cx="92" cy="255" rx="22" ry="13" fill="#4A8FC7"/><ellipse cx="148" cy="255" rx="22" ry="13" fill="#4A8FC7"/><circle cx="80" cy="255" r="3.5" fill="#AEE2FF"/><circle cx="89" cy="251" r="3.5" fill="#AEE2FF"/><circle cx="98" cy="251" r="3.5" fill="#AEE2FF"/><circle cx="136" cy="251" r="3.5" fill="#AEE2FF"/><circle cx="145" cy="251" r="3.5" fill="#AEE2FF"/><circle cx="154" cy="255" r="3.5" fill="#AEE2FF"/></g><ellipse cx="120" cy="195" rx="60" ry="65" fill="#5BA8E0"/><ellipse cx="120" cy="200" rx="38" ry="40" fill="#AEE2FF"/><g class="stitch-left-arm"><ellipse cx="60" cy="178" rx="17" ry="12" fill="#5BA8E0" transform="rotate(-20,60,178)"/></g><g class="stitch-chin-hand"><ellipse cx="152" cy="150" rx="15" ry="11" fill="#5BA8E0" transform="rotate(20,152,150)"/></g><g class="stitch-head-group"><g class="stitch-ear-l"><path d="M52,98 C30,40 12,20 40,24 C56,28 66,58 66,82Z" fill="#5BA8E0"/><path d="M56,92 C38,48 30,30 48,32 C58,35 64,58 64,78Z" fill="#FFB6D0"/></g><g class="stitch-ear-r"><path d="M188,98 C210,40 228,20 200,24 C184,28 174,58 174,82Z" fill="#5BA8E0"/><path d="M184,92 C202,48 210,30 192,32 C182,35 176,58 176,78Z" fill="#FFB6D0"/></g><circle cx="120" cy="110" r="54" fill="#5BA8E0"/><g class="stitch-eye-l"><ellipse cx="97" cy="105" rx="19" ry="21" fill="white"/><circle class="stitch-pupil" cx="101" cy="108" r="11" fill="#1a1a2e"/><circle cx="106" cy="102" r="5" fill="white"/></g><g class="stitch-eye-r"><ellipse cx="143" cy="105" rx="19" ry="21" fill="white"/><circle class="stitch-pupil" cx="139" cy="108" r="11" fill="#1a1a2e"/><circle cx="144" cy="102" r="5" fill="white"/></g><ellipse cx="120" cy="124" rx="8" ry="5" fill="#2a2a4e"/><g class="stitch-mouth-smile"><path d="M100,135 Q120,148 140,135" stroke="#2a2a4e" stroke-width="2.5" fill="none" stroke-linecap="round"/></g><ellipse cx="78" cy="125" rx="10" ry="6" fill="#FFB6D0" opacity="0.4" class="stitch-blush"/><ellipse cx="162" cy="125" rx="10" ry="6" fill="#FFB6D0" opacity="0.4" class="stitch-blush"/></g><g class="stitch-bubble"><circle cx="188" cy="58" r="6" fill="white" opacity="0.6"/><circle cx="198" cy="42" r="9" fill="white" opacity="0.7"/><ellipse cx="210" cy="24" rx="16" ry="13" fill="white" opacity="0.85"/><text x="210" y="29" text-anchor="middle" font-size="13" font-weight="bold" fill="#5BA8E0">?</text></g></g></svg>
+        </div>
+        <div class="glass-card fade-in-up">
+            <p class="password-teaser">Sebelum masuk, coba tebak passwordnya apa 🤭</p>
+            <div class="password-form">
+                <input type="password" id="passwordInput" class="password-input" placeholder="apa nyak passwordnya nyak?" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" data-1p-ignore data-lpignore="true" aria-label="Password rahasia">
+                <button id="btnPassword" class="btn-glow">Buka Pesannya ✨</button>
+            </div>
+            <p id="passwordError" class="password-error hidden">Hmmm kayaknya bukan itu sayang, clue nya ultah kamu 😝</p>
+        </div>
+    </div>
+</section>
+
+<!-- HALAMAN 3 - WELCOME -->
+<section id="pageWelcome" class="page" aria-label="Welcome">
+    <div class="page-content">
+        <div class="stitch-character" aria-hidden="true">
+            <svg viewBox="0 0 240 320" class="stitch-svg"><g class="stitch-whole"><ellipse cx="120" cy="295" rx="45" ry="8" fill="rgba(0,0,0,0.12)" class="stitch-shadow"/><g class="stitch-legs"><ellipse cx="92" cy="272" rx="22" ry="13" fill="#4A8FC7"/><ellipse cx="148" cy="272" rx="22" ry="13" fill="#4A8FC7"/><circle cx="80" cy="272" r="3.5" fill="#AEE2FF"/><circle cx="89" cy="268" r="3.5" fill="#AEE2FF"/><circle cx="98" cy="268" r="3.5" fill="#AEE2FF"/><circle cx="136" cy="268" r="3.5" fill="#AEE2FF"/><circle cx="145" cy="268" r="3.5" fill="#AEE2FF"/><circle cx="154" cy="272" r="3.5" fill="#AEE2FF"/></g><ellipse cx="120" cy="210" rx="60" ry="65" fill="#5BA8E0"/><ellipse cx="120" cy="215" rx="38" ry="40" fill="#AEE2FF"/><g class="stitch-arm-hl"><ellipse cx="68" cy="188" rx="17" ry="12" fill="#5BA8E0" transform="rotate(18,68,188)"/></g><g class="stitch-arm-hr"><ellipse cx="172" cy="188" rx="17" ry="12" fill="#5BA8E0" transform="rotate(-18,172,188)"/></g><g class="stitch-big-heart"><path d="M120,168 C108,148 82,144 82,162 C82,180 120,200 120,200 C120,200 158,180 158,162 C158,144 132,148 120,168Z" fill="#FF6B9D"/><path d="M120,178 C113,166 96,163 96,174 C96,184 120,196 120,196 C120,196 144,184 144,174 C144,163 127,166 120,178Z" fill="#FF9BB5" opacity="0.5"/><circle cx="105" cy="162" r="3" fill="white" opacity="0.7"/></g><g class="stitch-head-group"><g class="stitch-ear-l"><path d="M52,113 C30,55 12,35 40,39 C56,43 66,73 66,97Z" fill="#5BA8E0"/><path d="M56,107 C38,63 30,45 48,47 C58,50 64,73 64,93Z" fill="#FFB6D0"/></g><g class="stitch-ear-r"><path d="M188,113 C210,55 228,35 200,39 C184,43 174,73 174,97Z" fill="#5BA8E0"/><path d="M184,107 C202,63 210,45 192,47 C182,50 176,73 176,93Z" fill="#FFB6D0"/></g><circle cx="120" cy="125" r="54" fill="#5BA8E0"/><g class="stitch-eyes-happy"><path d="M80,120 Q97,105 114,120" stroke="#1a1a2e" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M126,120 Q143,105 160,120" stroke="#1a1a2e" stroke-width="4" fill="none" stroke-linecap="round"/></g><ellipse cx="120" cy="140" rx="8" ry="5" fill="#2a2a4e"/><g class="stitch-mouth-big"><path d="M90,150 Q120,175 150,150" stroke="#2a2a4e" stroke-width="3" fill="none" stroke-linecap="round"/></g><ellipse cx="78" cy="140" rx="12" ry="7" fill="#FFB6D0" opacity="0.55" class="stitch-blush"/><ellipse cx="162" cy="140" rx="12" ry="7" fill="#FFB6D0" opacity="0.55" class="stitch-blush"/></g></g></svg>
+        </div>
+        <h1 id="welcomeTitle" class="welcome-title"></h1>
+        <p id="welcomeSub1" class="welcome-sub hidden"></p>
+        <p id="welcomeSub2" class="welcome-sub hidden"></p>
+        <button id="btnWelcome" class="btn-glow hidden">Buka Suratnya 💌</button>
+    </div>
+</section>
+
+<!-- HALAMAN 4 - AMPLOP + SURAT JATUH -->
+<section id="pageEnvelope" class="page" aria-label="Amplop">
+    <div class="page-content env-center">
+        <p class="env-hint fade-in-up">Klik amplopnya sayang... 💌</p>
+
+        <!-- Amplop -->
+        <div class="env-wrap fade-in-up delay-1">
+            <div class="env" id="envelope" role="button" tabindex="0" aria-label="Buka amplop">
+                <div class="env-stitch" aria-hidden="true"><svg viewBox="0 0 90 80" class="env-stitch-svg"><g class="env-stitch-body"><circle cx="45" cy="42" r="24" fill="#5BA8E0"/><path d="M25,28 C17,8 10,4 22,9 C30,12 35,28 35,34Z" fill="#5BA8E0"/><path d="M65,28 C73,8 80,4 68,9 C60,12 55,28 55,34Z" fill="#5BA8E0"/><path d="M28,26 C21,12 18,8 26,11 C31,13 33,26 33,32Z" fill="#FFB6D0"/><path d="M62,26 C69,12 72,8 64,11 C59,13 57,26 57,32Z" fill="#FFB6D0"/><ellipse cx="36" cy="40" rx="7.5" ry="8.5" fill="white"/><ellipse cx="54" cy="40" rx="7.5" ry="8.5" fill="white"/><circle cx="37" cy="41" r="5" fill="#1a1a2e"/><circle cx="53" cy="41" r="5" fill="#1a1a2e"/><circle cx="40" cy="38" r="2" fill="white"/><circle cx="56" cy="38" r="2" fill="white"/><ellipse cx="45" cy="50" rx="4" ry="2.5" fill="#2a2a4e"/><path d="M37,56 Q45,63 53,56" stroke="#2a2a4e" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse cx="29" cy="48" rx="6" ry="3.5" fill="#FFB6D0" opacity="0.55"/><ellipse cx="61" cy="48" rx="6" ry="3.5" fill="#FFB6D0" opacity="0.55"/></g></svg></div>
+                <div class="env-body"></div>
+                <div class="env-triangle"></div>
+                <div class="env-flap" id="envFlap"></div>
+                <div class="env-seal"><span>💙</span></div>
+            </div>
+        </div>
+
+        <!-- SURAT KARTU - jatuh, berdiri, bisa dibuka -->
+        <div class="lc-overlay" id="letterCard" aria-hidden="true">
+            <div class="lc-card" id="lcCard" role="button" tabindex="0" aria-label="Buka surat">
+                <!-- Halaman dalam (tetap diam) -->
+                <div class="lc-page">
+                    <div class="lc-page-inner">
+                        <span class="lc-pg-heart">💕</span>
+                        <p class="lc-pg-title">Untuk Reaa, Sayangku</p>
+                        <p class="lc-pg-sub">Baca ya... ❤️</p>
+                    </div>
+                </div>
+                <!-- Cover depan (yang dibuka) -->
+                <div class="lc-cover">
+                    <div class="lc-cover-inner">
+                        <span class="lc-cv-seal">💌</span>
+                        <p class="lc-cv-name">Untuk Reaa</p>
+                        <p class="lc-cv-tap">Tap untuk membuka ✨</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HALAMAN 5 - SURAT -->
+<section id="pageLetter" class="page page-letter" aria-label="Surat Cinta">
+    <div class="letter-page-content">
+        <div class="letter-paper scroll-reveal"><div class="letter-paper-inner"><div class="letter-ribbon"></div><h2 class="letter-title">for my love, Rea ❤️</h2><div class="letter-body"><p class="letter-paragraph">hi sayang, aku buat ini semoga kamu suka yaaa.</p><p class="letter-paragraph">Sayang terimakasih udah ada di kehidupan aku untuk saat ini dan kedepannya insyaAllah, aku berterimakasih atas support support nya dari kamu aku bangga banget sama kamu </p><p class="letter-paragraph">Bangga dengan cara kamu bertahan ketika keadaan tidak mudah.</p><p class="letter-paragraph">Bangga dengan semua usaha yang mungkin tidak banyak orang lihat.</p><p class="letter-paragraph">Bangga dengan setiap langkah kecil yang berhasil kamu ambil.</p><p class="letter-paragraph letter-gap">Mungkin ada hari-hari dimana kamu merasa kurang cukup, atau lelah sama sesuatu, tapi aku harap kamu tidak mudah menyerah dan juga jangan lupa untuk selalu komunikasiin ke aku ya? kamu bukan orang yang lemah kok aku melihat itu sendiri dari mata aku yang kata kamu selalu berbinar itu.</p><p class="letter-paragraph">dari mataku itu, aku melihat seseorang yang luar biasa.</p><p class="letter-paragraph">aku melihat seseorang yang kuat, dan juga baik hati.</p><p class="letter-paragraph">seseorang yang selalu membuat aku bersyukur karena keberadaannya.</p><p class="letter-paragraph">seseorang yang selalu berusaha memberikan yang terbaik meskipun sedang lelah, dan moodnya selalu bikin aku tersenyum.</p><p class="letter-paragraph letter-gap">Dan yang paling membuatku bersyukur...</p><p class="letter-paragraph letter-highlight">Aku melihat seseorang yang aku cintai.</p><p class="letter-paragraph letter-gap">Thankyou for being in my life bèi, jangan bosen ya sama aku .</p></div><div class="letter-signature"><p>Dari yang selalu bangga sama kamu, thomas 💙</p></div></div></div>
+        <div class="gallery-section scroll-reveal"><h2 class="section-title">ur mood 📸</h2><p class="section-caption">best photo i have in my gallery ❤️</p><div class="gallery-grid"><div class="polaroid" data-index="0"><div class="polaroid-inner"><img src="rea1.jpeg" alt="1" loading="lazy"></div><p class="polaroid-caption">💕</p></div><div class="polaroid" data-index="1"><div class="polaroid-inner"><img src="rea2.jpeg" alt="2" loading="lazy"></div><p class="polaroid-caption">🌸</p></div><div class="polaroid" data-index="2"><div class="polaroid-inner"><img src="rea3.jpeg" alt="3" loading="lazy"></div><p class="polaroid-caption">✨</p></div><div class="polaroid" data-index="3"><div class="polaroid-inner"><img src="rea4.jpeg" alt="4" loading="lazy"></div><p class="polaroid-caption">💖</p></div></div></div>
+        <div id="lightbox" class="lightbox hidden" role="dialog"><button class="lb-close" id="lightboxClose">&times;</button><button class="lb-prev" id="lightboxPrev">&#10094;</button><button class="lb-next" id="lightboxNext">&#10095;</button><div class="lb-content"><img id="lightboxImg" src="" alt="Foto"></div></div>
+        <div class="reasons-section scroll-reveal"><h2 class="section-title">Alasan sayang banget sama kamu 💙</h2><div class="reasons-grid"><div class="reason-card" style="--delay:0.1s"><div class="reason-icon">💪</div><h3>Karena Kamu Kuat</h3><p>Kamu selalu bisa bangkit, bahkan saat dunia terasa berat sekalipun dan itu bisa jadi inspirasi tau di orang lain.</p></div><div class="reason-card" style="--delay:0.2s"><div class="reason-icon">💖</div><h3>Karena Kamu Lucu</h3><p>Kebaikanmu nyata dan mood kamu selalu membuat orang di sekitarmu merasa hangat.</p></div><div class="reason-card" style="--delay:0.3s"><div class="reason-icon">✨</div><h3>Karena Kamu Selalu Berusaha</h3><p>Usahamu tidak pernah sia-sia, bahkan yang tidak terlihat orang lain.</p></div><div class="reason-card" style="--delay:0.4s"><div class="reason-icon">🥰</div><h3>Karena Menjadi Diri Sendiri</h3><p>Kamu sudah cukup sempurna hanya dengan menjadi dirimu sendiri.</p></div></div></div>
+        <div class="ending-section scroll-reveal"><div class="stitch-character" aria-hidden="true"><svg viewBox="0 0 260 310" class="stitch-svg"><g class="stitch-whole"><ellipse cx="130" cy="290" rx="50" ry="9" fill="rgba(0,0,0,0.12)" class="stitch-shadow"/><g class="stitch-legs"><ellipse cx="102" cy="268" rx="22" ry="13" fill="#4A8FC7"/><ellipse cx="158" cy="268" rx="22" ry="13" fill="#4A8FC7"/><circle cx="90" cy="268" r="3.5" fill="#AEE2FF"/><circle cx="99" cy="264" r="3.5" fill="#AEE2FF"/><circle cx="108" cy="264" r="3.5" fill="#AEE2FF"/><circle cx="146" cy="264" r="3.5" fill="#AEE2FF"/><circle cx="155" cy="264" r="3.5" fill="#AEE2FF"/><circle cx="164" cy="268" r="3.5" fill="#AEE2FF"/></g><ellipse cx="130" cy="205" rx="60" ry="65" fill="#5BA8E0"/><ellipse cx="130" cy="210" rx="38" ry="40" fill="#AEE2FF"/><g class="stitch-hug-l"><ellipse cx="52" cy="178" rx="22" ry="13" fill="#5BA8E0" transform="rotate(-40,52,178)"/></g><g class="stitch-hug-r"><ellipse cx="208" cy="178" rx="22" ry="13" fill="#5BA8E0" transform="rotate(40,208,178)"/></g><g class="stitch-fh1"><path d="M45,80 C39,70 28,70 28,79 C28,88 45,98 45,98 C45,98 62,88 62,79 C62,70 51,70 45,80Z" fill="#FF6B9D" opacity="0.7"/></g><g class="stitch-fh2"><path d="M210,65 C205,57 197,57 197,63 C197,70 210,78 210,78 C210,78 223,70 223,63 C223,57 215,57 210,65Z" fill="#FFB6D0" opacity="0.6"/></g><g class="stitch-head-group"><g class="stitch-ear-l"><path d="M62,108 C40,50 22,30 50,34 C66,38 76,68 76,92Z" fill="#5BA8E0"/><path d="M66,102 C48,58 40,40 58,42 C68,45 74,68 74,88Z" fill="#FFB6D0"/></g><g class="stitch-ear-r"><path d="M198,108 C220,50 238,30 210,34 C194,38 184,68 184,92Z" fill="#5BA8E0"/><path d="M194,102 C212,58 220,40 202,42 C192,45 186,68 186,88Z" fill="#FFB6D0"/></g><circle cx="130" cy="120" r="54" fill="#5BA8E0"/><g class="stitch-eyes-happy"><path d="M90,115 Q107,100 124,115" stroke="#1a1a2e" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M136,115 Q153,100 170,115" stroke="#1a1a2e" stroke-width="4" fill="none" stroke-linecap="round"/></g><ellipse cx="130" cy="135" rx="8" ry="5" fill="#2a2a4e"/><g class="stitch-mouth-big"><path d="M100,145 Q130,172 160,145" stroke="#2a2a4e" stroke-width="3" fill="none" stroke-linecap="round"/></g><ellipse cx="88" cy="132" rx="12" ry="7" fill="#FFB6D0" opacity="0.55" class="stitch-blush"/><ellipse cx="172" cy="132" rx="12" ry="7" fill="#FFB6D0" opacity="0.55" class="stitch-blush"/></g></g></svg></div><h2 class="ending-title">Terima kasih sudah membaca sampai akhir, bèi ❤️</h2><p class="ending-sub">Dan kalau kamu lupa betapa berharganya dirimu, kamu bisa kembali ke surat ini kapan saja.</p><button id="btnHug" class="btn-glow btn-hug">Peluk virtual dulu nyakk? 🤗</button></div>
+        <div id="popupRomantic" class="popup-overlay hidden" role="dialog"><div class="popup-card"><div class="popup-hearts-bg"></div><h2 class="popup-title">I Love You Reaa ❤️</h2><p class="popup-message">Thanks for being in my life, bèi.</p><button id="btnClosePopup" class="btn-glow">Aku Juga Sayang Kamu 💙</button></div></div>
+    </div>
+</section>
+
+<div id="heartConfetti" class="heart-confetti-container" aria-hidden="true"></div>
+<script src="script.js"></script>
+</body>
+</html>
